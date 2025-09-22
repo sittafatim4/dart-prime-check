@@ -10,15 +10,16 @@ bool isPrime(int number) {
 
 void main() {
   print("Masukkan bilangan: ");
-  int? input = int.tryParse(stdin.readLineSync()!);
+  String? inputStr = stdin.readLineSync();
 
-  if (input != null) {
+  if (inputStr != null && int.tryParse(inputStr) != null) {
+    int input = int.parse(inputStr);
     if (isPrime(input)) {
       print("$input adalah bilangan prima.");
     } else {
       print("$input bukan bilangan prima.");
     }
   } else {
-    print("Input tidak valid.");
+    print("Input tidak valid. Harap masukkan angka.");
   }
 }
