@@ -18,11 +18,11 @@ void main() {
   if (inputStr != null && int.tryParse(inputStr) != null) {
     int input = int.parse(inputStr);
     if (isPrime(input)) {
-      print("Hore! $input adalah bilangan prima.");
+      print("Hore! $input adalah bilangan prima.");  // <-- output ramah
     } else {
-      print("Oops! $input bukan bilangan prima.");
+      print("Oops! $input bukan bilangan prima.");  // <-- output ramah
     }
   } else {
-    print("Input tidak valid. Harap masukkan angka.");
+    print("Input tidak valid. Harap masukkan angka."); // <-- output ramah
   }
 }
